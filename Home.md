@@ -10,7 +10,7 @@ Vitaminfo is an Android Application that is designed to give information about t
 
 ### Vitamins Activity:
 The first activity is a recycler view that lists all the vitamins. The layout for the view is two textviews. The first textview is made up of the letter of the vitamin with a circle around it to make it stand out. The second textview is the name of the vitamin. The user selects the name of the vitamin it wants and then moves on to the next activity which is the food activity. 
-
+![](https://github.com/Vitaminfo/Vitaminfo/blob/master/mainact.png?raw=true)
 
 
 ### Foods Activity:
