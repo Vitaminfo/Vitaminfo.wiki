@@ -30,3 +30,8 @@ When you press the floating button, you are taken to the daily calorie counter. 
 
 
 ![](https://github.com/Vitaminfo/Vitaminfo/blob/master/dailyact.png?raw=true)
+
+
+
+
+YouTube Link: https://youtu.be/hSpcTD-8Pvg 
