@@ -34,6 +34,6 @@ When you press the floating button, you are taken to the daily calorie counter. 
 
 
 
-YouTube Link: https://youtu.be/hSpcTD-8Pvg 
+YouTube Link: https://www.youtube.com/watch?v=r16O-zZuYdA&feature=youtu.be
 
 Presentation PDF: https://github.com/Vitaminfo/Vitaminfo/blob/master/Presentation%20Vitaminfo.pdf
