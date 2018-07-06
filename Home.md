@@ -13,14 +13,17 @@ The first activity is a recycler view that lists all the vitamins. The layout fo
 
 
 
-
 ### Foods Activity:
 
 The Foods Activity shows the Foods that contain the Vitamin the user has tapped on to view. From this activity, the user can scroll down or up to find the food he/she is interested. This activity uses the recycler view to display the Food.
 
+![](https://github.com/Vitaminfo/Vitaminfo/blob/master/Foods%20activity%20image.png)
 
 ### Food Information Activity:
 
+The Foods Information contains information about the food that the user has selected. The user chooses a food item from the Foods Activity and this activity is then started by that activity to show the user the nutrition information.
+
+![](https://github.com/Vitaminfo/Vitaminfo/blob/master/Food%20information%20image.png)
 
 #### Daily Calorie Intake: 
 When you press the floating button, you are taken to the daily calorie counter. This is an addition to the original idea. We did not have the chance to make this functional but I tried to make it look good. The user is able to keep his or her daily caloric intake here. 
