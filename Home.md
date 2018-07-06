@@ -1,4 +1,4 @@
-Welcome to the Vitaminfo wiki!
+# Welcome to the Vitaminfo wiki!
 
 ### What is Vitaminfo? 
 
