@@ -27,3 +27,6 @@ The Foods Information contains information about the food that the user has sele
 
 #### Daily Calorie Intake: 
 When you press the floating button, you are taken to the daily calorie counter. This is an addition to the original idea. We did not have the chance to make this functional but I tried to make it look good. The user is able to keep his or her daily caloric intake here. 
+
+
+![](https://github.com/Vitaminfo/Vitaminfo/blob/master/dailyact.png?raw=true)
