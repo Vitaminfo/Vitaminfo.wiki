@@ -16,6 +16,7 @@ The first activity is a recycler view that lists all the vitamins. The layout fo
 
 ### Foods Activity:
 
+The Foods Activity shows the Foods that contain the Vitamin the user has tapped on to view. From this activity, the user can scroll down or up to find the food he/she is interested. This activity uses the recycler view to display the Food.
 
 
 ### Food Information Activity:
